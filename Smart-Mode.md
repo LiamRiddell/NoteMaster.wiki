@@ -1,7 +1,7 @@
 NoteMaster Beta introduces the first key feature that makes NoteMaster unique. Smart Mode automatically recognizes keywords, and intelligently provides results as you type. 
 
 <p align="center">
-  <img width="600px" src="internals/img/app.png"/>
+  <img width="600px" src="https://github.com/LiamRiddell/NoteMaster/raw/master/internals/img/app.png"/>
 </p>
 
 Here's the full list of functionality:
