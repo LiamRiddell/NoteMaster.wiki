@@ -1,11 +1,4 @@
-# NoteMaster Language
-
-The latest release of NoteMaster releases one of the most prominenent features, NML evaluates natural language text and automatically tries to resolve it to an result.
-
-An example of NML:
-
-    100 + 10
-    // Output: 110
+NoteMaster Beta introduces the first key feature that makes NoteMaster unique. Smart Mode automatically recognizes keywords, and intelligently provides results as you type. Here's the full list of functionality:
 
 ## Unit Conversion
 
@@ -13,17 +6,6 @@ With `in (into, as, to)` you can convert one unit into another. NML will automat
 
     100cm in meters
     10m - 100cm
-
-## Time Zone Conversion - Coming Soon
-
-Use `time` or `now` function to get time in your time zone. You can prefix this functions with time zone location (or use `in` with time zone suffix) to get current time for specified location. Results are always in sync with global time, so, at any point of time you will get the right time.
-
-It's also possible to convert specific time or date from one time zone into another. Or calculate difference between time in different time zones:
-
-    PST time
-    New York time
-    Time in Madrid
-    2:30 pm HKT in Berlin
 
 ## Operations
 
@@ -43,13 +25,13 @@ You can use sign and word operators. Several expressions might be stacked togeth
 <tr><td>Exponent</td> <td>^</td> </tr>
 <tr><td>Left Shift</td> <td>&lt;&lt;</td> </tr>
 <tr><td>Right Shift</td> <td>&gt;&gt;</td> </tr>
-<tr><td>Modulo</td> <td>% - Coming Soon</td> </tr>
+<tr><td>Modulo</td> <td>%</td> </tr>
 
 </table>
 
 ## Numbers
 
-Besides decimal numeral system, it is possible to use numbers in binary, octal (coming soon) or hexadecimal form using appropriate prefix: `0b`, `0o` and `0x`.
+Besides decimal numeral system, it is also possible to use hexadecimal numbers using appropriate prefix: `0x`.
 
     100
     104.5
@@ -61,8 +43,6 @@ You can use [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) codes for currenc
 
 NML updates currency rates several times a day using [exchange rates api](http://exchangeratesapi.io/) service.
 
-[Coming Soon] - NML also supports a huge list of cryptocurrencies with hourly rates updates.
-
 ## Percentage
 
 In addition to general percentage operations like adding or subtracting percent of value (`$10 - 40%`), you also can use additional operations:
@@ -71,25 +51,10 @@ In addition to general percentage operations like adding or subtracting percent 
 <thead><tr><th width="60%"> Operation </th> <th> Example </th> </tr></thead>
 
 <tr><td>Percentage value</td> <td>20% of $10</td> </tr>
-<tr><td>Adding percentage</td> <td>5% on $30</td> </tr>
-<tr><td>Subtracting percentage</td>  <td>6% off 40 EUR</td> </tr>
-
-<tr><td>Percentage value of one value relative to another</td> <td>$50 as a % of $100 (Coming Soon)</td> </tr>
-<tr><td>Percentage addition of one value relative to another</td> <td>$70 as a % on $20 (Coming Soon)</td> </tr>
-<tr><td>Percentage subtraction of one value relative to another</td>  <td>$20 as a % off $70 (Coming Soon)</td> </tr>
-
-<tr><td>Value by percent part</td> <td>5% of what is 6 EUR (Coming Soon)</td> </tr>
-<tr><td>Value by percent addition</td> <td>5% on what is 6 EUR (Coming Soon)</td> </tr>
-<tr><td>Value by percent subtraction</td>  <td>5% off what is 6 EUR (Coming Soon)</td> </tr>
+<!-- <tr><td>Adding percentage</td> <td>5% of $30</td> </tr> -->
+<!-- <tr><td>Subtracting percentage</td>  <td>6% off 40 EUR</td> </tr> -->
 
 </table>
-
-## Scales - Coming Soon
-
-Scales used for shorter form of writing big numbers. Please note that one-letter scales are case-sensitive, since `m` used for meters, and `K` used for Kelvins. Supported scales: thousands (`k`, `thousand`), millions (`M`, `million`), billions (`billion`).
-
-    $2k
-    2M eur
 
 ## Variables
 
@@ -98,12 +63,6 @@ You can declare variables and reuse them using the `=` operator. Please note som
     $v = $20
     $v2 = 5%
     $v times 7 - $v2
-
-# Labels - Coming Soon
-
-You can declare labels by adding an `:` at the end of the text. This will be ignored and only execute the context to the right of the the `:` character. Labels do not store values unlike variables.
-
-    Result: 100 + 100
 
 ## Constants
 
@@ -121,57 +80,16 @@ By default trigonometrical functions uses parameters in radians.
 
 <table>
 <thead><tr><th width="60%"> Description </th> <th>Function</th> <th> Example </th> </tr></thead>
-
-<tr><td>N-th root</td> <td>root</td> <td>root 2 (8)</td> </tr>
-<tr><td>Square root</td> <td>sqrt</td> <td>sqrt 16</td> </tr>
-<tr><td>Cubed root</td> <td>cbrt</td> <td>cbrt 8</td> </tr>
-<tr><td>Absolute value</td> <td>abs</td> <td>abs(-4)</td> </tr>
-<tr><td>Logarithm</td> <td>log</td> <td>log 2 (10)</td> </tr>
-<tr><td>Natural logarithm</td> <td>ln</td> <td>ln 3</td> </tr>
-<tr><td>Factorial</td> <td>fact</td> <td>fact 5</td> </tr>
-<tr><td>Rounding</td> <td>round</td> <td>round 3.45</td> </tr>
-<tr><td>Ceiling</td> <td>ceil</td> <td>ceil 3.76</td> </tr>
-<tr><td>Flooring</td> <td>floor</td> <td>floor 2.56</td> </tr>
-<tr><td>Sine</td> <td>sin</td> <td>sin 45°</td> </tr>
-<tr><td>Cosine</td> <td>cos</td> <td>cos 3.45</td> </tr>
-<tr><td>Tangent</td> <td>tan</td> <td>tan 8</td> </tr>
-<tr><td>Arcsine</td> <td>arcsin</td> <td>arsin 30</td> </tr>
-<tr><td>Arccosine</td> <td>arccos</td> <td>arccos 85</td> </tr>
-<tr><td>Arctangent</td> <td>arctan</td> <td>arctan 9</td> </tr>
-<tr><td>Hyperbolic sine</td> <td>sinh</td> <td>sinh 3</td> </tr>
-<tr><td>Hyperbolic cosine</td> <td>cosh</td> <td>cosh 9</td> </tr>
-<tr><td>Hyperbolic tangent</td> <td>tanh</td> <td>tanh 11</td> </tr>
+<tr><td>Square root</td> <td>sqrt</td> <td>sqrt(16)</td> </tr>
+<tr><td>Natural logarithm</td> <td>ln</td> <td>ln(3)</td> </tr>
+<tr><td>Sine</td> <td>sin</td> <td>sin(45deg)</td> </tr>
+<tr><td>Cosine</td> <td>cos</td> <td>cos(3.45)</td> </tr>
+<tr><td>Tangent</td> <td>tan</td> <td>tan(8)</td> </tr>
+<tr><td>Arcsine</td> <td>asin</td> <td>asin(30)</td> </tr>
+<tr><td>Arccosine</td> <td>acos</td> <td>acos(85)</td> </tr>
+<tr><td>Arctangent</td> <td>atan</td> <td>atan(9)</td> </tr>
 </table>
 
-## CSS - Coming Soon (https://github.com/andyjansson/css-unit-converter)
-
-NML supports several CSS units: pixels (px), points (pt), em. Em is set to 16 px by default, but you can assign different value to it. Conversion from screen units to other length units performed using pixel per inch value (ppi). By default `ppi` is set to 96 pixels, which mean in every inch there're 96 pixels. You can set custom value for `ppi`.
-
-    12 pt in px
-    em = 20px
-    1.2 em in px
-    1 inch in px = 96 px
-    ppi = 326
-    1 cm in px = 128,35 px
-
-## Previous Result - Coming Soon
-
-Use `prev` token to use result from previous line:
-
-    Cost: $20 + 56 EUR
-    Discounted: prev - 5% discount
-
-## Sum - Coming Soon
-
-You can calculate sum of all lines above (until empty line) using `sum` ( `total` ) operator.
-
-    Result: sum $10 $15
-
-## Average - Soon
-
-You can calculate an average of all lines above (until empty line) using `average` ( `avg` ) operator.
-
-    Result: average
 
 ## Units of Measurement prefixes
 
@@ -270,7 +188,7 @@ NML supports all the followings UoM's. Please note, that all UoM's prefixes are 
 - ft3/h
 - yd3/s
 - yd3/min
-- yd3/h'
+- yd3/h
 
 ### Temperature
 
@@ -436,13 +354,6 @@ NML supports all the followings UoM's. Please note, that all UoM's prefixes are 
 - g (g-force)
 - m/s2
 
-## Date & Time - Coming Soon
-
-To make time calculations more straightforward, 1 year is equal to 365 days, and 1 month equal to 1/12 of the year. In cases where results give non-integer value, round functions might be used to make an integer. Supported units: Second, minute, hour, day, week, month, year. Use `fromunix` function to convert timestamp into dates.
-
-    round(1 month in days)
-    fromunix(1446587186)
-
 ## Temperature
 
 Supported units: kelvin, celsius, fahrenheit
@@ -462,16 +373,13 @@ Supported units: hectare, are, acre and all "squared" length units.
 
 Supported units: Pint, quart, gallon, tea spoon, table spoon, cup.
 
-    20 cm3
-    30 in3
-
 ## Weight
 
 Supported units: gram, tonne, pound, stone, ounce.
 
 ## Angular
 
-Supported units: radians, degree. You can use both as text form of unit (radians, degrees) as sign. For example, 45 °.
+Supported units: radians (rad), degree (deg).
 
 ## Data
 
@@ -487,15 +395,5 @@ Use hash symbol at the beginning of the line to make a header. If you want to co
     // This is comment
     Price: $11 + $34.45
 
-## Shortcuts - Partial Support
-
-<table>
-<tr><td width="80%">Surround with parentheses</td> <td>⇧⌘0</td> </tr>
-<tr><td>Copy result on current line</td> <td>⇧⌘C</td> </tr>
-<tr><td>Select all</td> <td>⌘A</td> </tr>
-<tr><td>Delete all</td> <td>⎇⌘⌫</td> </tr>
-<tr><td>Copy all</td> <td>⎇⌘C</td> </tr>
-<tr><td width="80%">Import</td> <td>⌘O</td> </tr>
-<tr><td>Export</td> <td>⌘S</td> </tr>
-<tr><td>Print</td> <td>⌘P</td> </tr>
-</table>
+## Not what you're looking for or have a great idea?
+As Smart Mode is in Beta there is limited functionality. If you can't find what you're looking for or want to recommend a feature. Create a feature request under the issues section!
