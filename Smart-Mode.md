@@ -2,7 +2,7 @@ NoteMaster Beta introduces the first key feature that makes NoteMaster unique. S
 
 ## Unit Conversion
 
-With `in (into, as, to)` you can convert one unit into another. NML will automatically convert units to perform operations if it's needed during conversion.
+With `in (into, as, to)` you can convert one unit into another. Smart Mode will automatically convert units to perform operations if it's needed during conversion.
 
     100cm in meters
     10m - 100cm
@@ -41,7 +41,7 @@ Besides decimal numeral system, it is also possible to use hexadecimal numbers u
 
 You can use [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) codes for currency (like USD, RUB, CAD etc). You can also use common currency names and signs, like `$` for the US dollars, or `€` for Euro.
 
-NML updates currency rates several times a day using [exchange rates api](http://exchangeratesapi.io/) service.
+NoteMaster updates currency rates several times a day using [exchange rates api](http://exchangeratesapi.io/) service.
 
 ## Percentage
 
@@ -93,7 +93,7 @@ By default trigonometrical functions uses parameters in radians.
 
 ## Units of Measurement prefixes
 
-NML supports all the followings UoM's. Please note, that all UoM's prefixes are case sensitive.
+NoteMaster supports all the followings UoM's. Please note, that all UoM's prefixes are case sensitive.
 
 ### Length
 
